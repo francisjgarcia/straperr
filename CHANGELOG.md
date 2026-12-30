@@ -1,14 +1,19 @@
 # Changelog
 
-## [v1.22.16](https://github.com/francisjgarcia/straperr/releases/tag/v1.22.16) (2026-11-21)
+## [v1.22.17](https://github.com/francisjgarcia/straperr/releases/tag/v1.22.17) (2026-12-30)
 
 
 ### 🐛 Bug fixes
 
+* fix(docker): bump python in /docker (#84) ([b112506](https://github.com/francisjgarcia/straperr/commit/b112506)) — dependabot[bot]
+
+
+
+## [v1.22.16](https://github.com/francisjgarcia/straperr/releases/tag/v1.22.16) (2026-11-21)
+### 🐛 Bug fixes
+
 * fix(deps): bump gunicorn from 27.0.0 to 27.0.1 in /src (#83) ([88ba341](https://github.com/francisjgarcia/straperr/commit/88ba341)) — dependabot[bot]
 * fix(docker): bump python in /docker (#82) ([34a1291](https://github.com/francisjgarcia/straperr/commit/34a1291)) — dependabot[bot]
-
-
 
 ## [v1.22.15](https://github.com/francisjgarcia/straperr/releases/tag/v1.22.15) (2026-11-14)
 ### 🐛 Bug fixes
