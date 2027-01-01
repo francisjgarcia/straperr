@@ -1,13 +1,18 @@
 # Changelog
 
-## [v1.22.17](https://github.com/francisjgarcia/straperr/releases/tag/v1.22.17) (2026-12-30)
+## [v1.22.18](https://github.com/francisjgarcia/straperr/releases/tag/v1.22.18) (2027-01-01)
 
 
 ### 🐛 Bug fixes
 
+* fix(deps): bump python-dotenv from 1.2.4 to 1.2.5 in /src (#85) ([e5690ba](https://github.com/francisjgarcia/straperr/commit/e5690ba)) — dependabot[bot]
+
+
+
+## [v1.22.17](https://github.com/francisjgarcia/straperr/releases/tag/v1.22.17) (2026-12-30)
+### 🐛 Bug fixes
+
 * fix(docker): bump python in /docker (#84) ([b112506](https://github.com/francisjgarcia/straperr/commit/b112506)) — dependabot[bot]
-
-
 
 ## [v1.22.16](https://github.com/francisjgarcia/straperr/releases/tag/v1.22.16) (2026-11-21)
 ### 🐛 Bug fixes
